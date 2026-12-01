@@ -1,10 +1,10 @@
 # slicerweb-app
 
-The published [SlicerWeb](https://github.com/lassoan/SlicerWeb) application:
-<https://lassoan.github.io/slicerweb-app/>
+The published [SlicerWeb](https://github.com/Slicer/SlicerWeb) application:
+<https://slicer.github.io/slicerweb-app/>
 
 This branch is the configuration of the application
-([docs/extensions.md](https://github.com/lassoan/SlicerWeb/blob/main/docs/extensions.md)); the site
+([docs/extensions.md](https://github.com/Slicer/SlicerWeb/blob/main/docs/extensions.md)); the site
 itself is on the branch `deploy/latest`, which GitHub Pages serves. That branch holds one build and
 no history: each build replaces the last one.
 
@@ -29,7 +29,7 @@ the extensions - needs `build` and `deploy` (below).
 ## Building and publishing
 
 This checkout holds the configuration only. It is built, published and tried with `slicerweb.py` of
-a [SlicerWeb](https://github.com/lassoan/SlicerWeb) checkout, run in this checkout (or given it
+a [SlicerWeb](https://github.com/Slicer/SlicerWeb) checkout, run in this checkout (or given it
 with `-C <folder>`). Its env file,
 `.env`, says where everything is on the computer (copied from SlicerWeb's `examples/minimal/.env.example`; `.gitignore`
 keeps it out of the repository):

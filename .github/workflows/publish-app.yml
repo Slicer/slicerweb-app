@@ -1,4 +1,4 @@
-# Publish the SlicerWeb application, https://lassoan.github.io/slicerweb-app/: SlicerWeb with the
+# Publish the SlicerWeb application, https://slicer.github.io/slicerweb-app/: SlicerWeb with the
 # configuration and extensions of application.json.
 #
 # Each channel - latest, or another such as stable or 1.0.0 - is published to a branch of its own,
@@ -29,7 +29,7 @@ permissions:
 
 jobs:
   publish:
-    uses: lassoan/SlicerWeb/.github/workflows/publish-app.yml@main
+    uses: Slicer/SlicerWeb/.github/workflows/publish-app.yml@main
     with:
       appRepository: ${{ github.repository }}
       appBranch: deploy/${{ inputs.channel }}
