@@ -20,7 +20,11 @@ no history: each build replaces the last one.
   file here named as one of SlicerWeb takes its place (to build it at another revision, say). The
   site is public: their sources must be public too.
 - `.github/workflows/publish-app.yml`: publishes a channel - `latest`, or another such as `stable` -
-  to the branch `deploy/<channel>`, from the release `runtime-<channel>`.
+  to the branch `deploy/<channel>`, from the release `runtime-<channel>`. It builds the site with
+  the download proxy of this repository's variable `SLICERWEB_DOWNLOAD_PROXY` (Settings > Secrets
+  and variables > Actions > Variables), through which a `?url=` link loads files of servers that
+  refuse cross-origin requests, such as GitHub release assets. Without it the site has no proxy and
+  such links load nothing.
 
 A change of the web application in SlicerWeb (a push to its `web/`) publishes `deploy/latest` again
 by itself, with the runtime that `runtime-latest` has. A change of the runtime - VTK, ITK, Slicer,
